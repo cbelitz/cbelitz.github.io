@@ -4,8 +4,11 @@ permalink: /research/
 ---
 Here you can find links to my past and ongoing research projects, as well as PDFs of published work.
 
+## 2026
+[Fairness implications of unmodeled reading skills in adaptive learning systems](/assets/papers/Stinar-2026-Fairness-Implications-Unmodeled-Reading.pdf) F. Stinar, H. Lee, **C. Belitz**, N. Nasiar, S. E. Fancsali, S. Ritter, H. Almoubayyed, R. S. Baker, J. Ocumpaugh, N. Bosch _Journal of Educational Data Mining_, 18(2), pp. 242-268 [DOI](https://doi.org/10.5281/zenodo.23837239)
+
 ## 2025
-[Investigating Algorithmic Bias in Affect Detectors with Constructed Categories of Student Identity](/assets/papers/affect_ICCE2025-vf_nn.pdf). N. Nasiar, Lee, H., **C. Belitz**, Stinar. F, R. Baker, J. Ocumpaugh, S. E. Fancsali, S. Ritter, N. Bosch. _Proceedings of the 33rd International Conference on Computers in Education. Asia-Pacific Society for Computers in Education_. pp. 1-10.
+[Investigating Algorithmic Bias in Affect Detectors with Constructed Categories of Student Identity](/assets/papers/affect_ICCE2025-vf_nn.pdf). N. Nasiar, Lee, H., **C. Belitz**, Stinar. F, R. Baker, J. Ocumpaugh, S. E. Fancsali, S. Ritter, N. Bosch. _Proceedings of the 33rd International Conference on Computers in Education. Asia-Pacific Society for Computers in Education_. pp. 1-10. [DOI](https://doi.org/10.58459/icce.2025.5915)
 
 [Strengthening our Resolve: AI ethical standards and resolving to make ethical AI decisions](/assets/papers/ALISE_2025_SIGSession_Stre.pdf) C.M. Pierson, A. Zalot, K. Jones, **C. Belitz**, J. Burgess, S. Lilley _Proceedings of the ALISE Annual Conference 2025_ pp. 1-2 [DOI](https://doi.org/10.21900/j.alise.2025.2035)
 
